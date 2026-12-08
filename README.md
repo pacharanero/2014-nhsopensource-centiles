@@ -1,8 +1,5 @@
-# 2014 Growth Chart Centile presentation
+# Centiles: a problem too small to bother with
 
-I can't actually remember where this was presented! It's here for posterity only.
-Updated to fix reveal.js version
-This work has all been superseded by the RCPCH Digital Growth Charts project https://growth.rcpch.ac.uk
+The deck has moved to [slides.marcusbaw.com](https://slides.marcusbaw.com/2014-nhsopensource-centiles/). See its [talk page](https://marcusbaw.com/presentations/2014/nhsopensource-centiles/).
 
-Marcus Baw
-March 2022
+[Current source](https://github.com/pacharanero/presentations/tree/live/2014-nhsopensource-centiles).
